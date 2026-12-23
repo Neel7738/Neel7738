@@ -50,6 +50,23 @@ Multi-agent AI system that helps small businesses automatically manage Google Bu
 
 ---
 
+### 🎯 ResumeMatch AI
+AI-powered resume analysis platform that evaluates how well a candidate's resume matches a job description, identifies skill gaps, and provides actionable recommendations to improve job readiness.
+
+#### Key Features
+- 🤖 LLM-powered resume and job description analysis
+- 📄 Resume parsing with support for PDF, DOCX, and TXT formats
+- 🎯 AI-generated resume compatibility score and match verdict
+- 🔍 Identification of matching skills, missing qualifications, and experience gaps
+- 📊 Evidence-based evaluation of candidate suitability
+- 💡 Personalized recommendations and actionable resume improvement plan
+
+**Tech Stack:** Python, FastAPI, LLMs, REST APIs
+
+🔗 **Repository:** https://github.com/Neel7738/resume-match-ai
+
+---
+
 ## 🌱 What I'm Working On
 
 - 🤖 Exploring AI integrations such as image classification, recommendation systems, and intelligent automation.
