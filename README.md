@@ -61,7 +61,7 @@ AI-powered resume analysis platform that evaluates how well a candidate's resume
 - 📊 Evidence-based evaluation of candidate suitability
 - 💡 Personalized recommendations and actionable resume improvement plan
 
-**Tech Stack:** Python, FastAPI, LLMs, REST APIs
+**Tech Stack:**  Python, FastAPI, Groq API (GPT-OSS-120B), Recharts, Pydantic, React, Vite, Tailwind CSS
 
 🔗 **Repository:** https://github.com/Neel7738/resume-match-ai
 
