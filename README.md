@@ -73,7 +73,6 @@ AI-powered resume analysis platform that evaluates how well a candidate's resume
 - 🔓 Contributing to open-source projects and learning collaborative software development practices.
 - 🌍 Building technology solutions that promote sustainability and community engagement.
 - 📚 Improving problem-solving skills through Data Structures & Algorithms.
-
 ---
 
 ## 🔓 Open Source
